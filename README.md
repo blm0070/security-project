@@ -2,7 +2,7 @@
 
 ## Team Members
 
-- Name: Abdias Salas, Brian Mai
+- Name: Abdias Salas, Bryan Mai
 - University Email: aes0233, blm0070
 
 ## Project Overview
